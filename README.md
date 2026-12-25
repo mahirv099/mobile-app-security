@@ -58,6 +58,10 @@ The takeaway: the automated scan is faster and wider, but the manual tools are w
 
 Reading an app's own code and configuration, mapping each issue to a recognised standard rather than just "this looks bad", and knowing where an automated scanner helps and where it needs a human to confirm.
 
+## Techniques
+
+The general static and dynamic analysis methodology behind this work — unpacking with jadx/apktool, reading the manifest and code, proxying traffic, inspecting local storage, and runtime instrumentation with Frida/Objection — is in [techniques/mobile-analysis-techniques.md](techniques/mobile-analysis-techniques.md).
+
 **Mahir Vahora** · [github.com/mahirv099](https://github.com/mahirv099)
 
 DIVA is a public app built to be analysed; no third-party or production app was touched.
