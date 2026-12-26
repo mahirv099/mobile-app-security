@@ -13,10 +13,10 @@ I surveyed the open-source mobile toolkit and settled on a working set:
 | MobSF | automated static + dynamic analysis, findings pre-mapped to MASVS |
 | jadx | decompile an APK back to readable Java to confirm a finding in the code |
 | apktool | unpack the APK to read the manifest and resources |
-| Frida / Objection | runtime instrumentation (hook functions, read memory), the core of iOS testing |
+| Frida / Objection | runtime instrumentation — hooking functions and reading memory at runtime (also the core of iOS runtime testing) |
 | Drozer | probe exported Android components |
 
-**Recommendation:** on Android, MobSF for the scan plus jadx and apktool to confirm findings in the actual code and config; on iOS, MobSF for static analysis plus Frida and Objection for runtime testing on a jailbroken device. Automated scanning finds candidates fast; manual tools prove them.
+**Recommendation (from the tool investigation).** The hands-on assessment here was on Android against DIVA; the iOS guidance below comes from surveying the tools, not from an iOS build. On Android: MobSF for the scan, plus jadx and apktool to confirm findings in the actual code and config. On iOS: MobSF for static analysis, plus Frida and Objection for runtime testing on a jailbroken device. Either way, automated scanning finds candidates fast and manual tools prove them.
 
 ## Method
 
